@@ -1,0 +1,28 @@
+[package]
+name = "carddock"
+version = "1.0.0"
+description = "CardDock (影像归仓) - 高可靠跨平台影像拷贝与回读校验工具"
+authors = ["CardDock"]
+edition = "2021"
+
+[lib]
+name = "carddock_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+blake3 = "1"
+twox-hash = "1.6"
+sha2 = "0.10"
+walkdir = "2"
+hex = "0.4"
+thiserror = "2"
+sysinfo = "0.33"
+chrono = "0.4"
